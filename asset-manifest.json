@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/manikumar-max.github.io/types-of-css-react-project/static/css/main.09b19c6a.css",
-    "main.js": "/manikumar-max.github.io/types-of-css-react-project/static/js/main.ac2c5052.js",
-    "static/media/victor-he-bVXvntN75zY-unsplash.jpg": "/manikumar-max.github.io/types-of-css-react-project/static/media/victor-he-bVXvntN75zY-unsplash.030bdf61ce53aa4d1cb5.jpg",
-    "static/media/dawid-zawila--G3rw6Y02D0-unsplash.jpg": "/manikumar-max.github.io/types-of-css-react-project/static/media/dawid-zawila--G3rw6Y02D0-unsplash.4d8c5aad3b09b421cbcc.jpg",
-    "static/media/image_1015f5c9.jpg": "/manikumar-max.github.io/types-of-css-react-project/static/media/image_1015f5c9.83fb7f4a47baa5960201.jpg",
-    "index.html": "/manikumar-max.github.io/types-of-css-react-project/index.html",
-    "main.09b19c6a.css.map": "/manikumar-max.github.io/types-of-css-react-project/static/css/main.09b19c6a.css.map",
-    "main.ac2c5052.js.map": "/manikumar-max.github.io/types-of-css-react-project/static/js/main.ac2c5052.js.map"
+    "main.css": "/types-of-css-react-project/static/css/main.09b19c6a.css",
+    "main.js": "/types-of-css-react-project/static/js/main.0a514338.js",
+    "static/media/victor-he-bVXvntN75zY-unsplash.jpg": "/types-of-css-react-project/static/media/victor-he-bVXvntN75zY-unsplash.030bdf61ce53aa4d1cb5.jpg",
+    "static/media/dawid-zawila--G3rw6Y02D0-unsplash.jpg": "/types-of-css-react-project/static/media/dawid-zawila--G3rw6Y02D0-unsplash.4d8c5aad3b09b421cbcc.jpg",
+    "static/media/image_1015f5c9.jpg": "/types-of-css-react-project/static/media/image_1015f5c9.83fb7f4a47baa5960201.jpg",
+    "index.html": "/types-of-css-react-project/index.html",
+    "main.09b19c6a.css.map": "/types-of-css-react-project/static/css/main.09b19c6a.css.map",
+    "main.0a514338.js.map": "/types-of-css-react-project/static/js/main.0a514338.js.map"
   },
   "entrypoints": [
     "static/css/main.09b19c6a.css",
-    "static/js/main.ac2c5052.js"
+    "static/js/main.0a514338.js"
   ]
 }
